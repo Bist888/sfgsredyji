@@ -23,7 +23,5 @@ python .\src\main.py
 - `docs/` — документация (как оформить GitHub Projects, как сдавать)
 - `.github/` — шаблоны задач (Issues)
 
-## Что нужно сделать на GitHub
 
-Подробная пошаговая инструкция находится в `docs/GITHUB_PROJECTS.md`.
 
