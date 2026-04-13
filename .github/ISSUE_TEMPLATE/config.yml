@@ -1,0 +1,6 @@
+blank_issues_enabled: false
+contact_links:
+  - name: Вопрос
+    url: https://github.com/
+    about: Если это не баг и не задача — опишите вопрос в обсуждении/комментарии.
+
